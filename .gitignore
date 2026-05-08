@@ -1,0 +1,18 @@
+# Local environment variables
+.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+ENV/
+
+# OS files
+.DS_Store
+
+# Docker volumes
+data/
+prometheus_data/
+grafana_data/
